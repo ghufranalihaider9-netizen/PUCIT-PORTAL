@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PUCIT Student Portal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="navbar">
+    <h1>🎓 PUCIT Portal</h1>
+    <div class="nav-user">
+      <div>
+        <div class="nav-nm" id="navName">Student</div>
+        <div class="nav-rl" id="navRoll">—</div>
+      </div>
+      <div class="nav-av" id="navAv">S</div>
+    </div>
+  </div>
+
+  <div class="jump">
+    <a href="#profile">👤 Profile</a>
+    <a href="#timetable">📅 Timetable</a>
+    <a href="#assignments">📝 Assignments</a>
+    <a href="#marks">📊 Marks</a>
+    <a href="#notices">📢 Notices</a>
+    <a href="#resources">📚 Resources</a>
+  </div>
+
+  <div class="container">
+
+    <!-- PROFILE -->
+    <div class="section" id="profile">
+      <h2 class="sec-title">👤 Profile</h2>
+
+      <!-- Display -->
+      <div class="box profile">
+        <div class="emoji">👨‍🎓</div>
+        <h3 id="dispName">Student</h3>
+        <p>
+          <strong>Roll:</strong> <span id="dispRoll">—</span><br>
+          <strong>Program:</strong> <span id="dispProgram">—</span><br>
+          <strong>Semester:</strong> <span id="dispSemester">—</span>
+        </p>
+        <div class="badges">
+          <span class="badge badge-cyan" id="dispBadge1">📅 Semester</span>
+          <span class="badge badge-green">✅ Active</span>
+          <span class="badge badge-purple">📚 5 Subjects</span>
+        </div>
+      </div>
+
+      <!-- Edit Profile Form -->
+      <div class="box">
+        <h3>✏️ Edit Your Profile</h3>
+        <p style="color:#8888aa;font-size:.85rem;margin-bottom:12px">
+          Apna naam, roll number, program aur semester likho — Save karo!
+        </p>
+        <div class="frow">
+          <input type="text" id="pName" placeholder="Your Name (e.g., Ali Khan)">
+          <input type="text" id="pRoll" placeholder="Roll Number (e.g., BSCS-F26-001)">
+        </div>
+        <div class="frow">
+          <input type="text" id="pProgram" placeholder="Program (e.g., BS Data Science)">
+          <input type="text" id="pSemester" placeholder="Semester (e.g., Fall 2026)">
+        </div>
+        <button class="btn btn-p" onclick="addItem('profile')">Save Profile</button>
+      </div>
+
+      <div class="stats">
+        <div class="stat">
+          <div class="stat-emoji">📝</div>
+          <div class="stat-n" id="statA">0</div>
+          <div class="stat-l">Assignments Pending</div>
+        </div>
+        <div class="stat">
+          <div class="stat-emoji">📅</div>
+          <div class="stat-n">5</div>
+          <div class="stat-l">Subjects</div>
+        </div>
+        <div class="stat">
+          <div class="stat-emoji">📢</div>
+          <div class="stat-n">4</div>
+          <div class="stat-l">Notices</div>
+        </div>
+        <div class="stat">
+          <div class="stat-emoji">📚</div>
+          <div class="stat-n">6</div>
+          <div class="stat-l">Resources</div>
+        </div>
+      </div>
+
+      <div class="box">
+        <h3>📌 Quick Info</h3>
+        <p class="info-text">
+          <strong>University:</strong> PUCIT, Lahore<br>
+          <strong>Old Campus:</strong> Allama Iqbal Campus, The Mall, Lahore<br>
+          <strong>New Campus:</strong> Quaid-e-Azam Campus, Canal Bank Road, Lahore<br>
+          <strong>Programs:</strong> BS CS, BS SE, BS IT, MCS, MS<br>
+          <strong>Semester:</strong> Fall 2026
+        </p>
+      </div>
+    </div>
+
+    <!-- TIMETABLE -->
+    <div class="section" id="timetable">
+      <h2 class="sec-title">📅 Weekly Timetable</h2>
+      <div class="box" style="padding:0; overflow-x:auto;">
+        <table>
+          <thead>
+            <tr>
+              <th>Day</th>
+              <th>8:30-10:00</th>
+              <th>10:00-11:30</th>
+              <th>11:30-1:00</th>
+              <th>1:00-2:30</th>
+              <th>2:30-4:00</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Monday</strong></td>
+              <td>💻 Programming Fundamentals</td>
+              <td>🖥️ Computer</td>
+              <td>📐 Maths</td>
+              <td>📊 Data Science</td>
+              <td>🖥️ PF Lab</td>
+            </tr>
+            <tr>
+              <td><strong>Tuesday</strong></td>
+              <td>📊 Data Science</td>
+              <td>📖 English</td>
+              <td>💻 Programming Fundamentals</td>
+              <td>📐 Maths</td>
+              <td>—</td>
+            </tr>
+            <tr>
+              <td><strong>Wednesday</strong></td>
+              <td>🖥️ Computer</td>
+              <td>📐 Maths</td>
+              <td>📊 Data Science</td>
+              <td>📖 English</td>
+              <td>🖥️ Computer Lab</td>
+            </tr>
+            <tr>
+              <td><strong>Thursday</strong></td>
+              <td>💻 Programming Fundamentals</td>
+              <td>📖 English</td>
+              <td>📊 Data Science</td>
+              <td>🖥️ Computer</td>
+              <td>—</td>
+            </tr>
+            <tr>
+              <td><strong>Friday</strong></td>
+              <td>📐 Maths</td>
+              <td>🖥️ Computer</td>
+              <td>📖 English</td>
+              <td>💻 Programming Fundamentals</td>
+              <td>🎤 Seminar</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- ASSIGNMENTS -->
+    <div class="section" id="assignments">
+      <h2 class="sec-title">📝 Assignments</h2>
+      <div class="box">
+        <h3>➕ Add Assignment</h3>
+        <div class="frow">
+          <input type="text" id="aTitle" placeholder="Assignment Title">
+          <select id="aSub">
+            <option value="">Select Subject</option>
+            <option>Programming Fundamentals</option>
+            <option>Computer</option>
+            <option>Data Science</option>
+            <option>Maths</option>
+            <option>English</option>
+          </select>
+        </div>
+        <div class="frow">
+          <input type="date" id="aDate">
+          <input type="text" id="aDesc" placeholder="Description (optional)">
+        </div>
+        <button class="btn btn-p" onclick="addItem('assignment')">Add Assignment</button>
+      </div>
+      <div id="aList"></div>
+    </div>
+
+    <!-- MARKS -->
+    <div class="section" id="marks">
+      <h2 class="sec-title">📊 Marks & CGPA</h2>
+      <div class="box">
+        <h3>➕ Add Marks</h3>
+        <div class="frow">
+          <select id="mSub">
+            <option value="">Select Subject</option>
+            <option>Programming Fundamentals</option>
+            <option>Computer</option>
+            <option>Data Science</option>
+            <option>Maths</option>
+            <option>English</option>
+          </select>
+          <input type="number" id="mObt" placeholder="Obtained Marks" min="0">
+        </div>
+        <div class="frow">
+          <input type="number" id="mTot" placeholder="Total Marks" value="100" min="1">
+          <input type="number" id="mCr" placeholder="Credits" value="3" min="1" max="4">
+        </div>
+        <button class="btn btn-p" onclick="addItem('mark')">Add Marks</button>
+      </div>
+
+      <div class="result">
+        <div class="result-label">Overall Percentage</div>
+        <div class="pct" id="rPct">0%</div>
+        <div class="bar"><div class="fill" id="rFill"></div></div>
+        <div class="grade" id="rGrade">—</div>
+        <div class="result-cgpa">CGPA: <strong id="rCgpa">0.00</strong> / 4.00</div>
+      </div>
+
+      <div class="box" style="margin-top:20px;">
+        <h3>📋 Subjects</h3>
+        <div id="mList"></div>
+      </div>
+
+      <div class="box">
+        <h3>📖 PUCIT Grading Scale</h3>
+        <div class="grade-scale">
+          <div class="gs-item"><strong>85-100%</strong><br><small>A+ (4.00)</small></div>
+          <div class="gs-item"><strong>80-84%</strong><br><small>A (3.70)</small></div>
+          <div class="gs-item"><strong>75-79%</strong><br><small>B+ (3.30)</small></div>
+          <div class="gs-item"><strong>70-74%</strong><br><small>B (3.00)</small></div>
+          <div class="gs-item"><strong>65-69%</strong><br><small>C+ (2.70)</small></div>
+          <div class="gs-item"><strong>60-64%</strong><br><small>C (2.30)</small></div>
+          <div class="gs-item"><strong>55-59%</strong><br><small>D+ (2.00)</small></div>
+          <div class="gs-item"><strong>50-54%</strong><br><small>D (1.70)</small></div>
+          <div class="gs-item"><strong class="red">Below 50%</strong><br><small>F (0.00)</small></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- NOTICES — Static HTML -->
+    <div class="section" id="notices">
+      <h2 class="sec-title">📢 Notices</h2>
+      <div class="box" style="border-left:4px solid #ff4757">
+        <h3 style="font-size:1rem">🔴 Final Exam Schedule Released</h3>
+        <p style="color:#8888aa;font-size:.9rem">Final exams will start from December 20, 2026.</p>
+        <small style="color:#666;font-size:.75rem">📅 Dec 10, 2026</small>
+      </div>
+      <div class="box" style="border-left:4px solid #00e5ff">
+        <h3 style="font-size:1rem">📢 Assignment Deadline Extended</h3>
+        <p style="color:#8888aa;font-size:.9rem">PF assignment deadline extended to December 15, 2026.</p>
+        <small style="color:#666;font-size:.75rem">📅 Dec 8, 2026</small>
+      </div>
+      <div class="box" style="border-left:4px solid #00e5ff">
+        <h3 style="font-size:1rem">📢 Convocation 2026</h3>
+        <p style="color:#8888aa;font-size:.9rem">Annual convocation on December 25, 2026.</p>
+        <small style="color:#666;font-size:.75rem">📅 Dec 5, 2026</small>
+      </div>
+      <div class="box" style="border-left:4px solid #00e5ff">
+        <h3 style="font-size:1rem">📢 Library Timings Changed</h3>
+        <p style="color:#8888aa;font-size:.9rem">Library open till 10 PM during exams.</p>
+        <small style="color:#666;font-size:.75rem">📅 Dec 1, 2026</small>
+      </div>
+    </div>
+
+    <!-- RESOURCES -->
+    <div class="section" id="resources">
+      <h2 class="sec-title">📚 Study Resources</h2>
+      <div class="rgrid">
+        <a href="#" class="rcard"><div class="ricon">📖</div><h4>Lecture Notes</h4><p>PDF notes for all subjects.</p></a>
+        <a href="#" class="rcard"><div class="ricon">🎥</div><h4>Video Lectures</h4><p>Recorded lectures.</p></a>
+        <a href="#" class="rcard"><div class="ricon">💻</div><h4>Code Examples</h4><p>Practice code.</p></a>
+        <a href="#" class="rcard"><div class="ricon">📝</div><h4>Past Papers</h4><p>Previous exam papers.</p></a>
+        <a href="#" class="rcard"><div class="ricon">📚</div><h4>E-Books</h4><p>Free e-books.</p></a>
+        <a href="#" class="rcard"><div class="ricon">🔗</div><h4>Useful Links</h4><p>Extra learning links.</p></a>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="footer" id="footerText">🎓 PUCIT Student Portal</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
